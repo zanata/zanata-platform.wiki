@@ -23,8 +23,6 @@ Each Resource Interface has a concrete implementation in the server, responsible
 The URI path for each method (or the entire implementation class) is specified with `@Path` annotations in the implementation. For example, `ProjectService` class is annotated with `@Path(ProjectService.SERVICE_PATH)`, `SERVICE_PATH` is a string which describes a path of `/projects/p/<projectSlug>` from the base server rest path.
 
 
-# Client-Side Resource Interfaces
+# Client-Side Implementation
 
-Each Resource Interface is extended to make a client-side interface used by RESTEasy to create proxy methods. Client-side interfaces are found in repository `zanata-api`, project `zanata-common-api` under `/src/main/java/org/zanata/rest/client`, and are usually named `I*Resource` (e.g. `IProjectResource`).
-
-Client-side interfaces are used by `ZanataProxyFactory` to create proxy methods used by Zanata clients, e.g. `org.zanata.rest.client.ZanataProxyFactory.getProject(String proj)`. `ZanataProxyFactory` is in repository `zanata-client`, project `zanata-rest-client` under `/src/main/java/org/zanata/rest/client`.
+Client-side interfaces are implemented using Jersey. Corresponding resource clients are in repository `zanata-client`, project `zanata-rest-client` under `/src/main/java/org/zanata/rest/client`.
