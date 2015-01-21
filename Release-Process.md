@@ -103,6 +103,7 @@ If Zanata's version of JBoss EAP has been updated recently, you may need to upda
 
     git fetch
     git checkout integration/master && git reset --hard origin/integration/master
+    mvn zanata:pull -B
     git branch -D legacy release || true
 
     git checkout legacy
