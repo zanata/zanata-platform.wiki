@@ -103,14 +103,18 @@ If Zanata's version of JBoss EAP has been updated recently, you may need to upda
 
     git fetch
     git checkout integration/master && git reset --hard origin/integration/master
+
     mvn zanata:pull -B
+    git add **/src/main/resources/**/*_*.properties
+    git commit -m "Fetch updated translations from translate.zanata.org"
+
     git branch -D legacy release || true
 
-    git checkout legacy
+    git checkout --track origin/legacy
     git merge origin/release --ff-only --quiet ||
     (echo please check for cherry-picked commits in legacy which were never merged into release; exit 1)
 
-    git checkout release
+    git checkout --track origin/release
     git merge origin/master --ff-only --quiet ||
     (echo please check for cherry-picked commits in release which were never merged into master; exit 1)
 
