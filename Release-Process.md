@@ -55,6 +55,8 @@ Make sure you have the latest version (head) from the repository, and that you a
 
 Note that the release process might work, but nexus-staging:release fail.  If you get an error, check to see if that is what happened.  If so, you will need to release the repo manually in Nexus here: https://oss.sonatype.org/index.html#stagingRepositories
 
+If the nexus-staging:release process failed, you may need to manually create and upload the bundle: http://central.sonatype.org/pages/manual-staging-bundle-creation-and-deployment.html
+
 ### Releasing Tennera (JGettext) ###
     cd tennera; git pull
     mvn -Dmaven.repo.local=$HOME/NotBackedUp/maven-central-release-repo \
