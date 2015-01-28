@@ -7,6 +7,7 @@ The editor prototype can be accessed via the **(Try the new alpha editor)** butt
 As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviours - any suggestions or reports can be forwarded to our [bug tracker](https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata).
 * [1150373](https://bugzilla.redhat.com/show_bug.cgi?id=1150373) - Keyboard shortcuts
 * [1172437](https://bugzilla.redhat.com/show_bug.cgi?id=1172437) - Add plurals to the new editor
+* []() - Zanata overlay module
 
 ##### New Features
 * [1127066](https://bugzilla.redhat.com/show_bug.cgi?id=1127066) - RFE: Copy Version button on project version listing
@@ -18,7 +19,7 @@ As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviou
 * [1124630](https://bugzilla.redhat.com/show_bug.cgi?id=1124630) - RFE: zanata-client uses Jersey instead of Resteasy
 * [1127056](https://bugzilla.redhat.com/show_bug.cgi?id=1127056) - Migration Guide for community users
 * [1122776](https://bugzilla.redhat.com/show_bug.cgi?id=1122776) - RFE: WebHooks callback API
-
+* [1186951](https://bugzilla.redhat.com/show_bug.cgi?id=1186951) - Zanata Overlay module
 ##### Bugfixes
 * [1132271](https://bugzilla.redhat.com/show_bug.cgi?id=1132271) - Access contact admin url without logging in will trigger an exception
 * [1154461](https://bugzilla.redhat.com/show_bug.cgi?id=1154461) - Admin user management list datascroller is broken
