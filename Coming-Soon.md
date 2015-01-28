@@ -1,4 +1,3 @@
-## Coming Soon
 ##### New Editor Prototype
 
 [1088137](https://bugzilla.redhat.com/show_bug.cgi?id=1088137) - Translation Editor: Alpha 1 Prototype
