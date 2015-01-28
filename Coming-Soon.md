@@ -9,15 +9,15 @@ As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviou
 * [1172437](https://bugzilla.redhat.com/show_bug.cgi?id=1172437) - Add plurals to the new editor
 
 ##### New Features
-* [1127066](https://bugzilla.redhat.com/show_bug.cgi?id=1127066) - RFE: Copy Version button on project version listing
+* [1127066](https://bugzilla.redhat.com/show_bug.cgi?id=1127066) - Copy Version button on project version listing
 * [1162383](https://bugzilla.redhat.com/show_bug.cgi?id=1162383) - Updated pages in Administration section
-* [1044261](https://bugzilla.redhat.com/show_bug.cgi?id=1044261) - RFE: Drupal integration with Zanata
-* [1120457]( https://bugzilla.redhat.com/show_bug.cgi?id=1120457) - RFE: Email notify the user when the language team permissions change
-* [1139950](https://bugzilla.redhat.com/show_bug.cgi?id=1139950) - RFE: Flexible Translation file naming
-* [1092193](https://bugzilla.redhat.com/show_bug.cgi?id=1092193) - RFE: Individual Translator Statistics
-* [1124630](https://bugzilla.redhat.com/show_bug.cgi?id=1124630) - RFE: zanata-client uses Jersey instead of Resteasy
+* [1044261](https://bugzilla.redhat.com/show_bug.cgi?id=1044261) - Drupal integration with Zanata
+* [1120457](https://bugzilla.redhat.com/show_bug.cgi?id=1120457) - Email notify the user when the language team permissions change
+* [1139950](https://bugzilla.redhat.com/show_bug.cgi?id=1139950) - Flexible Translation file naming
+* [1092193](https://bugzilla.redhat.com/show_bug.cgi?id=1092193) - Individual Translator Statistics
+* [1124630](https://bugzilla.redhat.com/show_bug.cgi?id=1124630) - zanata-client uses Jersey instead of Resteasy
 * [1127056](https://bugzilla.redhat.com/show_bug.cgi?id=1127056) - Migration Guide for community users
-* [1122776](https://bugzilla.redhat.com/show_bug.cgi?id=1122776) - RFE: WebHooks callback API
+* [1122776](https://bugzilla.redhat.com/show_bug.cgi?id=1122776) - WebHooks callback API
 * [1186951](https://bugzilla.redhat.com/show_bug.cgi?id=1186951) - Zanata Overlay module
 
 ##### Bugfixes
