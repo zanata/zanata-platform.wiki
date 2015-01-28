@@ -7,7 +7,6 @@ The editor prototype can be accessed via the **(Try the new alpha editor)** butt
 As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviours - any suggestions or reports can be forwarded to our [bug tracker](https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata).
 * [1150373](https://bugzilla.redhat.com/show_bug.cgi?id=1150373) - Keyboard shortcuts
 * [1172437](https://bugzilla.redhat.com/show_bug.cgi?id=1172437) - Add plurals to the new editor
-* []() - Zanata overlay module
 
 ##### New Features
 * [1127066](https://bugzilla.redhat.com/show_bug.cgi?id=1127066) - RFE: Copy Version button on project version listing
