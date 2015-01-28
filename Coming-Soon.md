@@ -19,6 +19,7 @@ As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviou
 * [1127056](https://bugzilla.redhat.com/show_bug.cgi?id=1127056) - Migration Guide for community users
 * [1122776](https://bugzilla.redhat.com/show_bug.cgi?id=1122776) - RFE: WebHooks callback API
 * [1186951](https://bugzilla.redhat.com/show_bug.cgi?id=1186951) - Zanata Overlay module
+
 ##### Bugfixes
 * [1132271](https://bugzilla.redhat.com/show_bug.cgi?id=1132271) - Access contact admin url without logging in will trigger an exception
 * [1154461](https://bugzilla.redhat.com/show_bug.cgi?id=1154461) - Admin user management list datascroller is broken
