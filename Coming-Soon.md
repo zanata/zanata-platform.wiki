@@ -29,7 +29,4 @@ As it is a _prototype_, there are bound to be some bugs and sub-optimal behaviou
 * [1172392](https://bugzilla.redhat.com/show_bug.cgi?id=1172392) - Project tab on dashboard does not show for users with no projects.
 * [1149968](https://bugzilla.redhat.com/show_bug.cgi?id=1149968) - Translation history shows last modifier as "Someone offline"
 * [1186084](https://bugzilla.redhat.com/show_bug.cgi?id=1186084) - WebUI is very slow if users cannot access Google
-* []() - 
-* []() - 
-* []() - 
 
