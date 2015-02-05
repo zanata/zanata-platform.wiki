@@ -1,13 +1,13 @@
 ## JBoss EAP 6.2
 
-You can [download JBoss EAP 6.2](http://www.jboss.org/jbossas/downloads/) to use with Zanata. Extract the archive. This location will be known as JBOSS_HOME for here on. You can start JBoss by typing the following on your command line.
+You can [download JBoss EAP 6.3](http://www.jboss.org/jbossas/downloads/) to use with Zanata. Extract the archive. This location will be known as JBOSS_HOME for here on. You can start JBoss by typing the following on your command line.
 
 ```sh
 $ cd $JBOSS_HOME
 $ ./bin/standalone.sh
 ```
 
-For developers on Red Hat Enterprise Linux, you can install JBoss EAP 6.2 by typing the following command on the terminal:
+For developers on Red Hat Enterprise Linux, you can install JBoss EAP 6.3 by typing the following command on the terminal:
 
 ```sh
 $ yum -y groupinstall "jboss-eap6"
@@ -16,7 +16,7 @@ $ yum -y install jbossas-standalone
 
 ```
 
-This way of installing will place Jboss files under 
+This way of installing will place JBoss files under 
 * /usr/share/jbossas (JBOSS_HOME)
 * /etc/jbossas
 * /var/lib/jbossas (shortcuts in /usr/share/jbossas)
