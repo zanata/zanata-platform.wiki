@@ -53,7 +53,7 @@ Overriding the WildFly version (only tested with 8.2.0):
      -Dcargo.basename=8.2.0.Final verify
 
 # Choosing EAP 6
-For EAP 6 (recommended for deployment and release testing):
+For EAP 6 (recommended for production, and release testing):
 
 To test against EAP6, you will need to provide a URL containing EAP6 as a zip.  For instance:
 
