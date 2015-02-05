@@ -1,4 +1,11 @@
-## JBoss EAP 6.2
+# WARNING
+
+The supported app servers are currently WildFly 8.1.0.Final and EAP 6.3.  AS 7 is no longer supported.
+
+Warning: This page is somewhat out of date.  Please see [[Working-With-Maven]] or ask on the zanata-devel mailing list.
+
+
+## JBoss EAP 6.3
 
 You can [download JBoss EAP 6.3](http://www.jboss.org/jbossas/downloads/) to use with Zanata. Extract the archive. This location will be known as JBOSS_HOME for here on. You can start JBoss by typing the following on your command line.
 
