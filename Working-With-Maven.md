@@ -38,15 +38,15 @@ After restarting your console-session, you should now be able to run `mvn`.
 
 Due to a limitation in Maven's ability to run plugin A, then B, then A again in the same phase (eg `pre-integration-test`), we actually have to start preparing the appserver in the `prepare-package` phase.  So even when just running `mvn package`, you have to choose an appserver or disable all integration tests.
 
-However, due to other limitations in Maven 3.0's profile activation, it doesn't reliably default to wildfly 8 as it should.  (So, use `mvn verify -Dappserver=wildfly8`, not just `mvn verify`.)
+However, due to other limitations in Maven 3.0's profile activation, it doesn't reliably default to wildfly 8 as it should.  (So, you have to use `mvn verify -Dappserver=wildfly8`, not just `mvn verify`.)
 
 
 # Choosing WildFly 8
-For WildFly (recommended for most development):
+For the standard version WildFly (recommended for most development, currently 8.1.0.Final):
 
     mvn -Dwildfly8 verify
 
-Overriding the WildFly version (only tested with 8.2.0):
+Overriding the WildFly version (only tested with 8.2.0.Final):
 
     mvn -Dwildfly8 \
      -Dcargo.installation=http://download.jboss.org/wildfly/8.2.0.Final/wildfly-8.2.0.Final.zip \
@@ -120,7 +120,10 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 
 `-Dinclude.test.patterns` (still works, but easier to use `-DallFuncTests` if you want to run all tests)
 
-`-Dcargo.installation` (unless using `-Djbosseap6`)
+`-Dcargo.installation` (unless using `-Djbosseap6`) NB: Don't use `zanata-server.zip` for testing any more.
+
+`-Darquillian.jboss.home` (obsolete; cargo downloads everything now)
+
 
 `-Dfunctional-test` (obsolete; use `-DskipFuncTests` to disable functional tests now)
 
