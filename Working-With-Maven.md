@@ -34,7 +34,9 @@ After restarting your console-session, you should now be able to run `mvn`.
 
 # Building and testing zanata-server
 
-**By default**, if you run `mvn verify` (or `package` or `install`), both Arquillian tests and functional tests will be run.  **The build will download and install a local copy of the app server to use in the test.**  
+**By default**, if you run `mvn verify` (or `package` or `install`), both the Arquillian tests and a few functional tests will be run.  **The build will download and install a local copy of the app server to use in the test.**  
+
+Use `-DallFuncTests` if you want all the functional tests, not just the Basic Acceptance Tests.
 
 Due to a limitation in Maven's ability to run plugin A, then B, then A again in the same phase (eg `pre-integration-test`), we actually have to start preparing the appserver in the `prepare-package` phase.  So even when just running `mvn package`, you have to choose an appserver or disable all integration tests.
 
@@ -43,7 +45,7 @@ However, due to other limitations in Maven 3.0's profile activation, it doesn't 
 # Choosing WildFly 8
 For the standard version WildFly (recommended for most development, currently 8.1.0.Final):
 
-    mvn -Dwildfly8 verify
+    mvn -Dwildfly8 verify # -DallFuncTests for all tests
 
 Overriding the WildFly version (only tested with 8.2.0.Final):
 
@@ -58,7 +60,7 @@ To test against EAP6, you will need to provide a URL containing EAP6 as a zip.  
 
     mvn -Djbosseap6 \
      -Dcargo.installation=http://example.com/downloads/myjbosseap63.zip \
-     -Dcargo.basename=myjbosseap63 verify
+     -Dcargo.basename=myjbosseap63 verify # -DallFuncTests for all tests
 
 # Skipping tests
 
@@ -100,6 +102,7 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 
 - `wildfly8` - Enable testing against Wildfly 8 (automatically installed under `target/`)
 - `jbosseap6` - Enable testing against EAP 6 (NB: you need to provide a URL for an EAP zip; automatically installed under `target/`)
+- `allFuncTests` - Enable all functional tests, not just smoke tests (BATs)
 - `nogwt` - Skips GWT compilation (for use with DevMode)
 - `chrome` - speeds up GWT compilation by targeting Safari/Chrome browsers only
 - `firefox` - speeds up GWT compilation by targeting Mozilla browsers only
@@ -124,7 +127,6 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 `-Dcargo.installation` (unless using `-Djbosseap6`) NB: Don't use `zanata-server.zip` for testing any more.
 
 `-Darquillian.jboss.home` (obsolete; cargo downloads everything now)
-
 
 `-Dfunctional-test` (obsolete; use `-DskipFuncTests` to disable functional tests now)
 
