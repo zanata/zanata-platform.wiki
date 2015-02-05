@@ -13,9 +13,9 @@
 
 - Java Development Kit (JDK) 1.7 - yum install java-1.7.0-openjdk-devel
 - GIT - Source code repository
-- Eclipse IDE for J2EE (Kepler 4.2)
-- MySQL database
-- JBoss AS 7.2 (EAP 6.1)
+- Eclipse IDE for J2EE (Kepler 4.2) or IntelliJ IDEA
+- MySQL database 5.1 - 5.5, or mariadb
+- WildFly 8.1+ or EAP 6.3+ (can be auto-installed for integration tests)
 - Maven v3
 
 # Code style (for new files)
@@ -23,6 +23,8 @@
 See [[Coding Guide]].
 
 # Zanata Developer Setup Guide
+
+NB: if you just want to run Zanata via integration tests (or via `cargo:run`) you need not set up mysql, JBoss or the datasource.
 
 
 1. install JDK 1.7 (see above)
