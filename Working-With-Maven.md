@@ -40,7 +40,6 @@ Due to a limitation in Maven's ability to run plugin A, then B, then A again in 
 
 However, due to other limitations in Maven 3.0's profile activation, it doesn't reliably default to wildfly 8 as it should.  (So, you have to use `mvn verify -Dappserver=wildfly8`, not just `mvn verify`.)
 
-
 # Choosing WildFly 8
 For the standard version WildFly (recommended for most development, currently 8.1.0.Final):
 
@@ -74,6 +73,8 @@ To skip functional tests:
 **To skip both types of integration test**:
 
     mvn verify -DskipArqTests -DskipFuncTests ...
+
+You ought to be able to use `-DskipITs` instead, but we haven't found a good way to do this without duplicating a lot of Maven config.  If you do use `-DskipITs`, the tests will be skipped, but the appserver will still be downloaded and/or installed twice (and started once)!
 
 To skip all tests:
 
