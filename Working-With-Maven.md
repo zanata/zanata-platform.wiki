@@ -34,10 +34,15 @@ After restarting your console-session, you should now be able to run `mvn`.
 
 # Building and testing zanata-server
 
-**By default**, if you run `mvn verify` (or `package` or `install`), both Arquillian tests and functional tests will be run.  **The build will download and install a local copy of the app server to use in the test.**  But you do need to specify an app server, or tell maven not to run integration tests (see below):
+**By default**, if you run `mvn verify` (or `package` or `install`), both Arquillian tests and functional tests will be run.  **The build will download and install a local copy of the app server to use in the test.**  
 
-# WildFly 8
-For WildFly (recommended for development):
+Due to a limitation in Maven's ability to run plugin A, then B, then A again in the same phase (eg `pre-integration-test`), we actually have to start preparing the appserver in the `prepare-package` phase.  So even when just running `mvn package`, you have to choose an appserver or disable all integration tests.
+
+However, due to other limitations in Maven 3.0's profile activation, it doesn't reliably default to wildfly 8 as it should.  (So, use `mvn verify -Dappserver=wildfly8`, not just `mvn verify`.)
+
+
+# Choosing WildFly 8
+For WildFly (recommended for most development):
 
     mvn -Dwildfly8 verify
 
@@ -47,7 +52,9 @@ Overriding the WildFly version (only tested with 8.2.0):
      -Dcargo.installation=http://download.jboss.org/wildfly/8.2.0.Final/wildfly-8.2.0.Final.zip \
      -Dcargo.basename=8.2.0.Final verify
 
-# EAP 6
+# Choosing EAP 6
+For EAP 6 (recommended for deployment and release testing):
+
 To test against EAP6, you will need to provide a URL containing EAP6 as a zip.  For instance:
 
     mvn -Djbosseap6 \
@@ -71,6 +78,10 @@ To skip functional tests:
 To skip all tests:
 
     mvn verify -DskipUnitTests -DskipArqTests -DskipFuncTests ...
+
+To run unit tests only:
+
+   mvn test # as it should be
 
 # Testing with random ports
 
@@ -105,6 +116,17 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 - `-Dit.test=MyTest` - runs only tests which match `*MyTest*`; useful for re-running an integration test
 - `-Darquillian.jboss.home=/my/jboss` - When running integration tests, tells maven where to find the jboss server to use. [Obsolete]
 
+# (Mostly) Obsolete properties
+
+`-Dinclude.test.patterns` (still works, but easier to use `-DallFuncTests` if you want to run all tests)
+
+`-Dcargo.installation` (unless using `-Djbosseap6`)
+
+`-Dfunctional-test` (obsolete; use `-DskipFuncTests` to disable functional tests now)
+
+`-DnewCompiler` (obsolete; we changed the Groovy compiler)
+
+
 # Common Commands
 
 ### Generate Eclipse Configuration
@@ -113,16 +135,24 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 
 ### Exploded deployment to local JBoss server
 
-    mvn -Pexplode -DskipTests package
+    mvn -Pexplode -DskipTests -DskipArqTests -DskipFuncTests package
 
 or more commonly one of these (disable GWT compilation; enable debug and testdata):
 
-    mvn -Pexplode,nogwt -DskipTests package
-    mvn -Pchrome -DskipTests package
+    mvn -Pexplode,nogwt -DskipTests -DskipArqTests -DskipFuncTests package
+    mvn -Dchrome -DskipTests -DskipArqTests -DskipFuncTests package
 
-### Run integration tests
+### Run Arqullian integration tests against WildFly
 
-    mvn -Pnogwt -Darquillian.jboss.home=/my/jboss verify
+    mvn -Dnogwt -Dappserver=wildfly8 -DskipFuncTests verify
+
+### Run basic Selenium tests against WildFly
+
+    mvn -Dchrome -Dappserver=wildfly8 -DskipArqTests verify
+
+### Run all Selenium tests against WildFly
+
+    mvn -Dchrome -Dappserver=wildfly8 -DskipArqTests -DallFuncTests verify
 
 ## Using the JBoss.org Maven Repositories (optional reading)
 
