@@ -1,3 +1,8 @@
+# WARNING
+
+Warning: This page is very old and mostly wrong.  Please see [[Working-With-Maven]].
+
+
 # How to setup and configure JBoss AS for Zanata development
 
 # Getting and Installing JBoss
