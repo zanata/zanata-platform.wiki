@@ -1,6 +1,8 @@
 # WARNING
 
-Warning: This page is very old and mostly wrong.  Please see [[Working-With-Maven]].
+The supported app servers are currently WildFly 8.1.0.Final and EAP 6.3.  Earlier versions are no longer supported.
+
+Warning: This page is very old and mostly wrong.  Please see [[Working-With-Maven]] or ask on the zanata-devel mailing list.
 
 
 # How to setup and configure JBoss AS for Zanata development
