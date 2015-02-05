@@ -34,7 +34,7 @@ After restarting your console-session, you should now be able to run `mvn`.
 
 # Building and testing zanata-server
 
-By default, if you run `mvn verify`, both Arquillian tests and functional tests will be run.  But you need to specify an app server:
+By default, if you run `mvn verify`, both Arquillian tests and functional tests will be run.  The build will download and install a local copy of the app server to use in the test.  But you do need to specify an app server:
 
 # WildFly 8
 For WildFly (recommended for development):
@@ -58,11 +58,11 @@ To test against EAP6, you will need to provide a URL containing EAP6 as a zip.  
 
 To skip Arquillian tests:
 
-    mvn verify -DskipArqTests ...
+    mvn verify -Dwildfly8 -DskipArqTests ...
 
 To skip functional tests:
 
-    mvn verify -DskipFuncTests ...
+    mvn verify -Dwildfly8 -DskipFuncTests ...
 
 To skip both:
 
@@ -72,6 +72,17 @@ To skip all tests:
 
     mvn verify -DskipUnitTests -DskipArqTests -DskipFuncTests ...
 
+# Testing with random ports
+
+By default, the build will use the same appserver ports for every build.  If you try to run multiple simultaneous builds on the same machine, you will get port conflicts.
+
+`build.sh` is a wrapper script which pre-allocates a number of random ports for the tests to use, then runs `mvn` with your chosen options.
+
+For instance:
+
+    ./build.sh -Dwildfly8 verify
+
+If you need to allocate the ports directly (or you want to add a new port), see `etc/scripts/allocate-jboss-ports` and `etc/scripts/allocate-ports`.
 
 # Maven Profiles used with Zanata (zanata-war)
 
