@@ -34,7 +34,7 @@ After restarting your console-session, you should now be able to run `mvn`.
 
 # Building and testing zanata-server
 
-By default, if you run `mvn verify`, both Arquillian tests and functional tests will be run.  The build will download and install a local copy of the app server to use in the test.  But you do need to specify an app server:
+**By default**, if you run `mvn verify` (or `package` or `install`), both Arquillian tests and functional tests will be run.  **The build will download and install a local copy of the app server to use in the test.**  But you do need to specify an app server, or tell maven not to run integration tests (see below):
 
 # WildFly 8
 For WildFly (recommended for development):
@@ -64,7 +64,7 @@ To skip functional tests:
 
     mvn verify -Dwildfly8 -DskipFuncTests ...
 
-To skip both:
+**To skip both types of integration test**:
 
     mvn verify -DskipArqTests -DskipFuncTests ...
 
