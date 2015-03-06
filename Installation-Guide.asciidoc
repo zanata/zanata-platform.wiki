@@ -149,6 +149,13 @@ To store multilingual text, Zanata database should be capable of dealing with UT
 [source,sh]
 sudo mysql -u $ZANATA_DB_USER -p$ZANATA_DB_PASS -e "CREATE DATABASE zanata DEFAULT CHARACTER SET='utf8';"
 
+
+Your tables should all be InnoDB/UTF-8. To check this at any time, you can run the following query:
+[source,sql]
+----
+SELECT TABLE_SCHEMA, TABLE_NAME, ENGINE, TABLE_ROWS, TABLE_COLLATION FROM information_schema.TABLES WHERE TABLE_TYPE='BASE TABLE' and TABLE_SCHEMA NOT IN ('mysql', 'performance_schema');
+----
+
 === Configure JBoss
 Prior configure JBoss, especially modifing +{standalone_xml}+ it is recommend to stop the jboss service by
 [source,sh]
