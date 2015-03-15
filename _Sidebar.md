@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Release Notes]]
+- [[Documentation]]
 - [[Translator Guide]]
  * [[Getting Started]]
      - [[Creating a New Account and Signing In|Translators-New-Account]]
