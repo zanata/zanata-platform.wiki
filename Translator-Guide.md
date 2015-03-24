@@ -1,4 +1,0 @@
-- [[Getting Started|Getting Started]]
-- [[Contributing Translations|Contributing Translations]]
-- [[Opening Translation Project|Opening a Translation Project]]
-- [[WebTrans Keyboard Shortcuts|Keyboard Shortcuts]]
