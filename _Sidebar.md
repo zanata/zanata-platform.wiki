@@ -6,7 +6,6 @@
 - [[Installation Guide]]
  * [[Installation Guide for JBoss EWP 5.1 (Deprecated)]]
  * [[Email]]
- * [[Wildfly]]
 - [[Integration Guide]]
  * [[Project Types]]
  * Clients
