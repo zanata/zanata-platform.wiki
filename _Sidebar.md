@@ -5,7 +5,6 @@
 - [[Documentation]]
 - [[Installation Guide]]
 - [[Integration Guide]]
- * [[Project Types]]
  * Clients
      - [[Client Configuration Files|Client Configuration]]
        - [[Client Command Hooks]]
