@@ -59,4 +59,3 @@
      - [[Translation Validation]]
 - [[Security]]
      - [[Security Advisories]]
-- [[Change Log]]
