@@ -20,7 +20,7 @@
 :ZANATA_WAR_DOWNLOAD_URL: http://sourceforge.net/projects/zanata/files/latest/download?source=files
 
 
-
+= Please refer to http://zanata.readthedocs.org/en/latest/configuration/installation/ for installation guide.
 
 = Installation Guide
 
