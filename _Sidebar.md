@@ -4,7 +4,6 @@
 - [[Release Notes]]
 - [[Documentation]]
 - [[Installation Guide]]
- * [[Installation Guide for JBoss EWP 5.1 (Deprecated)]]
  * [[Email]]
 - [[Integration Guide]]
  * [[Project Types]]
