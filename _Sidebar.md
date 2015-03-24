@@ -23,7 +23,6 @@
      - Java client in Fedora
            - [[Fedora Packaging Guide|Fedora packaging Guide]]
            - [[Status update|Fedora package status]]
- * [[Python Library|Zanata Python Library]]
  * [[REST API|Rest API]]
      - [[Terminology|Rest API Terminology]]
      - [[Extensions|REST Extensions]]
