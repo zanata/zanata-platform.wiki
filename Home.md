@@ -1,27 +1,17 @@
 _* Note:Please visit [Docs] (http://zanata.readthedocs.org/en/latest/) and [Zanata Help](http://zanata.org/help/) for latest documentation. Documentation for development of Zanata itself will stay on this wiki.*_
 
-# Welcome to the Zanata project
+# About Zanata
 
-Zanata is an open source, web-based Translation Management System developed by Red Hat and community contributors. It allows translators to translate documentation and software online using a web browser. It is written in Java and uses modern web technologies like JBoss, Seam, GWT, Hibernate, and RESTEasy.  It currently supports translation of DocBook/Publican documentation via gettext PO
-files, and translation of software projects via PO files or Java Properties files, and translation of plain text and LibreOffice documents.  Projects can be pushed to and pulled from a Zanata server using a Maven plugin or a Java client, or individual documents can be uploaded through the website.
+Zanata is a web-based system for managing localization projects. Localization (L10n) is the process of translating software or documentation into different languages.
 
-Zanata provides several features to help translators overcome some of the common problems of document translation. Such features include:
+Zanata is written in Java and uses modern web technologies such as JBoss, Seam, GWT, and Hibernate. It also presents a REST API. It currently supports translation of software through Gettext/PO, Java Properties and XLIFF (partial), and DocBook/Publican documentation through PO files. Projects can be uploaded to and downloaded from a Zanata server using a Maven plugin or a command-line client.
 
-- **Multi-user editing** - Many translators can work simultaneously on one project.
-- **Live editing** - Translators can see changes from other translators as soon as each message is saved.
-- **Multiple project versions** - Zanata tracks current and past versions of projects.
+A public instance of Zanata is hosted on [translate.zanata.org](https://translate.zanata.org) which accepts content from open source projects for translation.
 
-For **developers and writers**: By using Zanata for your translations, you can open up your project for translations **without** having to open your entire project's version control.
+For projects hosted on jboss.org, use the JBoss instance of Zanata at [translate.jboss.org](https://translate.jboss.org/).
 
-For **translators**: No need to deal with PO files, gettext or a version control system - just log in to the website, join a language team and start translating, with translation memory (history of similar translations) and the ability to see updates from other translators in seconds.
+Zanata is free software, licensed under the LGPL.
 
-Zanata has been deployed at:
+For more information, please visit http://zanata.org/
 
- - [translate.zanata.org](https://translate.zanata.org) for general open source translations. Just sign in with OpenID or create an account.
- - [translate.jboss.org](https://translate.jboss.org/) for jboss.org projects.  Visit http://community.jboss.org/wiki/Zanata for instructions on how to get started.
-
-
-# Communicate
-
-- The #Zanata IRC channel is on freenode: [http://webchat.freenode.net/?channels=zanata]
-- The project page is here: http://zanata.org/
+# IRC channel (Freenode)[http://webchat.freenode.net/?channels=zanata]
