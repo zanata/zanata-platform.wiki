@@ -1,6 +1,4 @@
 - [[Getting Started|Getting Started]]
-- [[Creating a New Account and Signing In|Translators-New-Account]]
-- [[Joining a Language Team|Joining a Language Team]]
 - [[Contributing Translations|Contributing Translations]]
 - [[Opening Translation Project|Opening a Translation Project]]
 - [[WebTrans Keyboard Shortcuts|Keyboard Shortcuts]]
