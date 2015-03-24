@@ -1,4 +1,4 @@
--* Note:we are currently updating our documentations in both [Docs] (http://zanata.readthedocs.org/en/latest/) and [Zanata Help](http://zanata.org/help/). documentation for development of Zanata itself will stay on this wiki.*
+_* Note:we are currently updating our documentations in both [Docs] (http://zanata.readthedocs.org/en/latest/) and [Zanata Help](http://zanata.org/help/). documentation for development of Zanata itself will stay on this wiki.*_
 
 # Welcome to the Zanata project
 
