@@ -14,4 +14,4 @@ Zanata is free software, licensed under the LGPL.
 
 For more information, please visit http://zanata.org/
 
-**IRC channel** (Freenode)[http://webchat.freenode.net/?channels=zanata]
+**IRC channel** (Freenode) [http://webchat.freenode.net/?channels=zanata]
