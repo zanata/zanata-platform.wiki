@@ -4,7 +4,6 @@
 - [[Release Notes]]
 - [[Documentation]]
 - [[Installation Guide]]
- * [[Email]]
 - [[Integration Guide]]
  * [[Project Types]]
  * Clients
