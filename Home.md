@@ -10,7 +10,8 @@ A public instance of Zanata is hosted on [translate.zanata.org](https://translat
 
 For projects hosted on jboss.org, use the JBoss instance of Zanata at [translate.jboss.org](https://translate.jboss.org/).
 
-Zanata is free software, licensed under the (LGPL)[http://www.gnu.org/licenses/lgpl-2.1.html]
+
+Zanata is free software, licensed under the [LGPL](http://www.gnu.org/licenses/lgpl-2.1.html)
 
 For more information, please visit http://zanata.org/
 
