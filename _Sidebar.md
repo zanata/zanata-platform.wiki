@@ -6,8 +6,6 @@
 - [[Installation Guide]]
  * [[Installation Guide for JBoss EWP 5.1 (Deprecated)]]
  * [[Email]]
- * [[Infinispan]]
- * [[JMS Messaging]]
  * [[Wildfly]]
 - [[Integration Guide]]
  * [[Project Types]]
