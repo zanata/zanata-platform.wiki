@@ -1,1 +1,1 @@
-= Please refer to http://zanata.readthedocs.org/en/latest/configuration/installation/ for installation guide.
+Please refer to http://zanata.readthedocs.org/en/latest/configuration/installation/ for installation guide.
