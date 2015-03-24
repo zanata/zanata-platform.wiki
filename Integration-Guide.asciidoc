@@ -366,8 +366,7 @@ http://<Host>:9990/
 
 === FAQ about integrating with Zanata
 
-
-### Why doesn't Zanata communicate directly with version control systems such as SVN and Git?
+#### Why doesn't Zanata communicate directly with version control systems such as SVN and Git?
 
 A typical work flow in open source L10N has been to store the translation resources (i.e. PO files) within a version control system (VCS) such as CVS, SVN or Git. Applications such as Transifex has made life a lot easier for translators, as they can retrieve and submit files via a web interface, and these are automatically synchronised with the upstream VCS. With this approach, translations are always kept 'upstream'.
 
@@ -377,7 +376,7 @@ When you push content to Zanata for translation, you are not actually pushing PO
 
 With this in mind, it doesn't really make sense to synchronise directly with other VCSs. The Zanata approach encourages explicit push and pull of content, and we provide libraries and client tools to help with this tasks for common file formats and project types. 
 
-### That said, how do I hook Zanata up directly with upstream VCSs?
+#### That said, how do I hook Zanata up directly with upstream VCSs?
 
 Note that with the Zanata approach it is technically possible to use the same work flow as systems that do communicate directly with upstream VCSs (e.g. transifex), although we don't recommmend this approach for the reasons given above. 
 
