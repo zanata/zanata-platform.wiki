@@ -5,8 +5,6 @@
 - [[Documentation]]
 - [[Translator Guide]]
  * [[Getting Started]]
-     - [[Creating a New Account and Signing In|Translators-New-Account]]
-     - [[Joining a Language Team]]
  * [[Contributing Translations]]
      - [[Opening a Translation Project]]
  * [[WebTrans Keyboard Shortcuts|Keyboard Shortcuts]]
