@@ -112,7 +112,29 @@ $ $EDITOR standalone/configuration/standalone.xml
 These properties should be set to the location where Zanata will store system statistics, and search indexes respectively.
 
 ## Configure security domain `zanata` in standalone.xml
-See [[JAAS-Authentication]]
+===== Security Domains
+
+Insert following under element +<security-domains>+:
+[source,xml]
+<security-domains>
+    ...
+    <security-domain name="zanata">
+        <authentication>
+            <login-module code="org.zanata.security.ZanataCentralLoginModule" flag="required"/>
+        </authentication>
+    </security-domain>
+    <security-domain name="zanata.openid">
+        <authentication>
+            <login-module code="org.zanata.security.OpenIdLoginModule" flag="required"/>
+        </authentication>
+    </security-domain>
+    <security-domain name="zanata.internal">
+        <authentication>
+            <login-module code="org.jboss.seam.security.jaas.SeamLoginModule" flag="required"/>
+        </authentication>
+    </security-domain>
+    ...
+</security-domains>
 
 If jboss is running, tell it to apply the change with:
 ```sh
