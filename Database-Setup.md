@@ -2,30 +2,21 @@
 
 # Install MySQL
 
-- Run
-
-    yum install mysql
-
- to install MySql client on your machine.
-- Run
-
-    yum install mysql-server
-
- to install MySql server on your machine. You may also want to run
-
-    mysql_secure_installation
-
- to help secure your MySql install
-
+1. Install MySQL client - `yum install mysql`
+2. Install MySQL server - `yum install mysql-server`
+3. Run `mysql_secure_installation` for initial setup
 
 # JDBC Driver
 
 - You will need to install the MySql JDBC driver, Connector/J into JBoss AS.
-- Download it from http://www.mysql.com/products/connector/j/.
+- Download it from http://www.mysql.com/products/connector/j/
 - Then, untar/unzip it and extract the **jar** file.
 - Copy the **jar** file into $JBOSS_HOME/server/default/lib.
   Or 
 - Download through Maven. Jar file will be in ~/.m2/repository/mysql/mysql-connector-java/5.1.9/mysql-connector-java-5.1.9.jar
+  Or
+- run `yum install mysql-connector-java`. 
+- create shortcut `sudo ln -sf /usr/share/java/mysql-connector-java.jar $DEPLOYMENTS_DIR/mysql-connector-java.jar`
 
 # Setup for Zanata
 
