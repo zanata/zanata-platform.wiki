@@ -24,7 +24,6 @@
  * [[Release Process|Release Process]]
  * [[Eclipse configuration|Eclipse Setup]]
  * [[GWT DevMode|DevMode]]
- * [[Coding Guidelines|Coding Guide]]
  * [[License Compatibility]]
  * [[WebDriver Automated Tests]]
      - [[Writing WebDriver Tests]]
