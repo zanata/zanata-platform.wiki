@@ -51,25 +51,15 @@ Search `subsystem xmlns="urn:jboss:domain:naming:1.3"` and add bindings as follo
 ```
 Optional entries that can be defined in JNDI please refer to source org.zanata.config.JndiBackedConfig.
 
-## Make JavaMelody work on AS7
-Modify the file `$JBOSS7_HOME/modules/system/layers/base/sun/jdk/main/module.xml` to insert 
-```xml
-<path name="com/sun/management"/>
-```
-immediately after
-```xml
-<paths>
-```
 ## Install MySQL driver
 ```sh
 $ sudo yum install mysql-connector-java
-$ cd $JBOSS7_HOME
+$ cd $JBOSS_HOME
 $ ln -s /usr/share/java/mysql-connector-java.jar standalone/deployments/
 ```
-Reference: http://jaitechwriteups.blogspot.com/2012/02/jboss-as-710final-thunder-released-java.html
 
 ## Create a datasource for Zanata:
-Create the file `$JBOSS7_HOME/standalone/deployments/zanata-ds.xml` (modify to suit):
+Create the file `$JBOSS_HOME/standalone/deployments/zanata-ds.xml` (modify to suit):
 ```xml
     <?xml version="1.0" encoding="UTF-8"?>
     <!-- http://docs.jboss.org/ironjacamar/schema/datasources_1_0.xsd -->
@@ -149,9 +139,8 @@ To run integration tests (`mvn integration-test` or `mvn verify`), a fresh insta
 
 # Building and deploying:
 ```sh
-$ git checkout seam230final
 $ mvn clean install -DskipTests -Pnogwt
-$ cp zanata-war/target/zanata-2.2-SNAPSHOT.war $JBOSS7_HOME/standalone/deployments/zanata.war
+$ cp zanata-war/target/zanata-2.2-SNAPSHOT.war $JBOSS_HOME/standalone/deployments/zanata.war
 ```
 # Other things that might help
 In `bin/standalone.conf`:
