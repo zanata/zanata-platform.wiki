@@ -1,7 +1,3 @@
-# How to destroy your database with mysql
-
-# Introduction
-
 # Delete an empty project by ID
 
 To delete an empty project 'myprojectid' by ID:
