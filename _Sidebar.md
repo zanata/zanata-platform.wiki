@@ -4,7 +4,7 @@
 - [[Release Notes]]
 - [[Documentation]]
 - [[Installation Guide]]
-- [[Integration Guide]]
+- Integration Guide
  * Clients
      - [[Maven Integration|Zanata Maven Integration]]
      - [[Java command line client |Zanata Java Client]]
