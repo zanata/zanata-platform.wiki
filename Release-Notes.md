@@ -23,7 +23,6 @@ Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of
 
 ### 2.3
  - [[Offline Translation Features]]: non-po projects can now be translated offline
- - Alphabetical Project List: project list is now sorted alphabetically by default (see [[bug 727826 | https://bugzilla.redhat.com/show_bug.cgi?id=727826]])
  - [[Validation Features]]: validation can now be run on multiple documents
 
 ### 2.0
