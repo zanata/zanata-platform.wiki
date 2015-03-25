@@ -1,6 +1,6 @@
 To prevent virus infected document being uploaded, Zanata is capable of working with clamav.
 If clamav is not installed, a warning will be logged when files are uploaded.
-If clamav is installed but +clamd+ is not running, 
+If clamav is installed but `clamd` is not running, 
 Zanata may reject all uploaded files (depending on file type).  To install and run clamav:
 [source,sh]
 ```
