@@ -20,6 +20,6 @@ fi
 You should probably also ensure that freshclam is set to run at least once per day,
 to keep virus definitions up to date.
 The clamav package will probably do this for you, but you can check by looking for `/etc/cron.daily/freshclam`.
-To override the default behaviour above, you can set the system property +virusScanner+ when running the server. 
+To override the default behaviour above, you can set the system property `virusScanner` when running the server. 
 `DISABLED` means no virus scanning will be performed; all files will be assumed safe. 
 Any other value will be treated as the name of a virus scanner command: the command will be called with the name of a file to scan.
