@@ -21,11 +21,6 @@ For more information, please visit http://zanata.org/
 
 
 # Issue tracking
-All new issues should be filed here:
-- https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata
-
-And you can browse recent issues here:
-- https://bugzilla.redhat.com/buglist.cgi?product=Zanata
-
-Older issues can be found here: 
-- http://code.google.com/p/flies/issues/list
+- https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata - new issues
+- https://bugzilla.redhat.com/buglist.cgi?product=Zanata - current issues
+- http://code.google.com/p/flies/issues/list - old issue (obsolete)
