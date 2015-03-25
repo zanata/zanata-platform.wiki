@@ -1,5 +1,3 @@
-# Setting up Eclipse for Zanata Development
-
 # Getting Eclipse
 
 The recommended distribution of Eclipse for Zanata development is the [Eclipse IDE for Java EE Developers (Helios/3.6)](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/heliosr).
