@@ -113,7 +113,7 @@ These properties should be set to the location where Zanata will store system st
 
 ## Configure security domain `zanata` in standalone.xml
 
-Insert following under element +<security-domains>+:
+Insert following under element `<security-domains>`:
 [source,xml]
 <security-domains>
     ...
