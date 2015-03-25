@@ -19,6 +19,7 @@
  * [[Database configuration|Database Setup]]
  * [[JBoss AS configuration|JBoss Setup]]
  * [[JBoss AS 7|JBoss AS 7]]
+ * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
  * [[Release Process|Release Process]]
  * [[Eclipse configuration|Eclipse Setup]]
