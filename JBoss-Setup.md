@@ -155,9 +155,6 @@ The default profile will build multiple war files for each authentication mechan
   <tr><td>`-DinternalAuth`</td><td>Internal Authentication</td><td>zanata-{version}-internal.war</td></tr>
 </table>
 
-See also [[JAASAuthentication]].
-
-
 ## Building and Deploying (Zanata 1.4)
 
 Run the following command for a full build of `zanata.war`:
