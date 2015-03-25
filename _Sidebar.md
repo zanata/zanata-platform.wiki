@@ -19,7 +19,7 @@
  * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
  * [[Release Process|Release Process]]
- * [[Eclipse configuration|Eclipse Setup]]
+ * [[Eclipse Setup]]
  * [[GWT DevMode]]
  * [[License Compatibility]]
  * [[WebDriver Automated Tests]]
