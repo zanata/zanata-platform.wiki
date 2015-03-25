@@ -17,7 +17,6 @@
  * [[Raw Document API|Raw File REST API]]
 - [[Developer Guide|Developer Guide]]
  * [[Database configuration|Database Setup]]
- * [[JBoss AS configuration|JBoss Setup]]
  * [[JBoss AS 7|JBoss AS 7]]
  * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
