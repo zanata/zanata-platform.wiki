@@ -1,5 +1,4 @@
-# Using the Maven plugin for Zanata integration
-
+_Please refer to http://zanata.org/help/cli/cli-install/ for supported Zanata client._
 # Introduction
 
 The zanata plugin provides several goals under the zanata: prefix. For example:
