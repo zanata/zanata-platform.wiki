@@ -1,1 +1,0 @@
-### Please refer to http://zanata.org/help/cli/cli-install/ for Zanata client options
