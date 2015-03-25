@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Release Notes]]
 - [[Documentation]]
-- [[Installation Guide]]
 - Integration Guide
  * Clients
      - [[Maven Integration|Zanata Maven Integration]]
