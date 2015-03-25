@@ -41,15 +41,5 @@
      - [[Command Line Client Architecture]]
  * [[Repositories]]
  * [[Where is the code for X?]]
-- [[Testing]]
- * Taxonomy
-     - [[General Terminology]]
-     - [[Web UI Taxonomy]]
-     - [[Widget Events]]
- * [[User Modeling]]
- * Request For Enhancement (RFE)
-     - [[JBoss EAP 6.1.0 Support]]
-     - [[Messages Review]]
-     - [[Translation Validation]]
 - [[Security]]
      - [[Security Advisories]]
