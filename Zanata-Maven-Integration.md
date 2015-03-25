@@ -1,5 +1,6 @@
-_Please refer to http://zanata.org/help/cli/cli-install/ for supported Zanata client._
-# Introduction
+Zanata maven client is mainly used by developers for testing. 
+**_Please refer to http://zanata.org/help/cli/cli-install/ for supported Zanata client._**
+
 
 The zanata plugin provides several goals under the zanata: prefix. For example:
 
