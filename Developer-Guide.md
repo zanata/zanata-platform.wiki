@@ -18,9 +18,6 @@
 - WildFly 8.1+ or EAP 6.3+ (can be auto-installed for integration tests)
 - Maven v3
 
-# Code style (for new files)
-
-See [[Coding Guide]].
 
 # Zanata Developer Setup Guide
 
