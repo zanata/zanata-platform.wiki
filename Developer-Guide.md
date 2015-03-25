@@ -29,7 +29,7 @@ NB: if you just want to run Zanata via integration tests (or via `cargo:run`) yo
 
 1. install JDK 1.7 (see above)
 1. install git
-1. get Zanata source [[GitHub Setup]]
+1. Clone Zanata repo [[https://github.com/zanata/zanata-server.git]]
 1. [install Maven](Working-With-Maven#Installing_Maven_on_Fedora)
 1. [install MySQL client and server](Database-Setup#Install_MySQL)
 1. [create database: zanata](Database-Setup#Setup_for_Zanata)
