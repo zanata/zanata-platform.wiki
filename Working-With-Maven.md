@@ -1,9 +1,6 @@
-# Maven settings for Zanata
-
 # Overview
 
 This document outlines the usage of maven within the zanata-war project.
-
 
 # Installing Maven on Fedora
 
@@ -106,7 +103,7 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 - `nogwt` - Skips GWT compilation (for use with DevMode)
 - `chrome` - speeds up GWT compilation by targeting Safari/Chrome browsers only
 - `firefox` - speeds up GWT compilation by targeting Mozilla browsers only
-- `explode` - Enables exploded deployment during the 'package' phase
+- `explode` - Enables exploded deployment during the 'package' phase.
 - `replace-static` - Replace exploded deployment *without* triggering a redeployment. Useful when you are just changing xhtml or similar static content.
 - `dev` - Activates common development settings (enable debug, import test data)
 - `mysql` - Activates settings for using mysql as the datasource (H2 is the default)
@@ -141,6 +138,14 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 
 ### Exploded deployment to local JBoss server
 
+In maven settings.xml, insert `<jboss.home>` tag 
+```
+<profile>
+   <id>default</id>
+   <properties>
+      <jboss.home>${your.jboss.path}</jboss.home>
+   ...
+```
     mvn -Pexplode -DskipTests -DskipArqTests -DskipFuncTests package
 
 or more commonly one of these (disable GWT compilation; enable debug and testdata):
