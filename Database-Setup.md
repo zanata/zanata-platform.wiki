@@ -1,5 +1,3 @@
-# How to configure MySQL database for Zanata
-
 # Install MySQL
 
 1. Install MySQL client - `yum install mysql`
