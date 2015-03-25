@@ -16,7 +16,6 @@
  * [[Extensions|REST Extensions]]
  * [[Raw Document API|Raw File REST API]]
 - [[Developer Guide|Developer Guide]]
- * [[GitHub configuration|GitHub Setup]]
  * [[Database configuration|Database Setup]]
  * [[JBoss AS configuration|JBoss Setup]]
  * [[JBoss AS 7|JBoss AS 7]]
