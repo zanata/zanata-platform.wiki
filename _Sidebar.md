@@ -6,7 +6,6 @@
 - [[Installation Guide]]
 - [[Integration Guide]]
  * Clients
-     - [[Client Command Hooks]]
      - [[Maven Integration|Zanata Maven Integration]]
      - [[Java command line client |Zanata Java Client]]
      - Java client in Fedora
