@@ -35,20 +35,27 @@ $ service jbossas start
 ```
 
 # Preparation:
-## Add JNDI entries for `zanata` in standalone.xml
+## Configure JNDI entries in standalone.xml
 Search `subsystem xmlns="urn:jboss:domain:naming:1.3"` and add bindings as following. Adjust the paths/emails accordingly.
 
 ```xml
 <subsystem xmlns="urn:jboss:domain:naming:1.3">
     <bindings>
-        <simple name="java:global/zanata/security/auth-policy-names/internal" value="zanata.internal"/>
-        <simple name="java:global/zanata/security/admin-users" value="admin"/>
-        <simple name="java:global/zanata/files/document-storage-directory" value="/example/path"/>
-        <simple name="java:global/zanata/email/default-from-address" value="no-reply@zanata.org"/>
+        <simple name="java:global/zanata/files/document-storage-directory" value="/example/path"/> #1.
+        <simple name="java:global/zanata/security/auth-policy-names/internal" value="zanata.internal"/> #2.
+        <simple name="java:global/zanata/security/auth-policy-names/openid" value="zanata.openid"/> #3.
+        <simple name="java:global/zanata/security/admin-users" value="admin"/> #4.
+        <simple name="java:global/zanata/email/default-from-address" value="no-reply@zanata.org"/> #5.
     </bindings>
     <remote-naming/>
 </subsystem>
 ```
+1. Replace `/example/path` with the absolute path to the directory for document storage.
+2. Remove this line to disable internal authentication.
+3. Remove this line to disable OpenId authentication.
+4. Replace `admin` with the lists of users that will become the admin once they finished registration. Use with care!
+5. Replace `no-reply@zanata.org` with the email address you want your user to see as "From:".
+
 Optional entries that can be defined in JNDI please refer to source org.zanata.config.JndiBackedConfig.
 
 ## Install MySQL driver
