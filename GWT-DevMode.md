@@ -1,5 +1,3 @@
-# Developing Zanata with GWT DevMode
-
 # Introduction
 
 Instead of re-compiling and re-deploying zanata.war after every change, you can test Zanata UI changes much more easily by using GWT DevMode in Eclipse.
