@@ -3,13 +3,12 @@
 - [[Home]]
 - [[Release Notes]]
 - [[Documentation]]
-- Integration Guide
- * Clients
-     - [[Maven Integration|Zanata Maven Integration]]
-     - [[Java command line client |Zanata Java Client]]
-     - Java client in Fedora
-           - [[Fedora Packaging Guide|Fedora packaging Guide]]
-           - [[Status update|Fedora package status]]
+- Clients
+   - [[Maven Integration|Zanata Maven Integration]]
+   - [[Java command line client |Zanata Java Client]]
+   - Java client in Fedora
+         - [[Fedora Packaging Guide|Fedora packaging Guide]]
+         - [[Status update|Fedora package status]]
 - [[REST API|Rest API]]
  * [[Terminology|Rest API Terminology]]
  * [[Extensions|REST Extensions]]
@@ -21,7 +20,7 @@
  * [[Working with Maven|Working With Maven]]
  * [[Release Process|Release Process]]
  * [[Eclipse configuration|Eclipse Setup]]
- * [[GWT DevMode|DevMode]]
+ * [[GWT DevMode]]
  * [[License Compatibility]]
  * [[WebDriver Automated Tests]]
      - [[Writing WebDriver Tests]]
