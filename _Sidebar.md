@@ -16,7 +16,7 @@
  * [[Extensions|REST Extensions]]
  * [[Raw Document API|Raw File REST API]]
 - [[Developer Guide|Developer Guide]]
- * [[Database configuration|Database Setup]]
+ * [[Database Setup]]
  * [[JBoss Setup]]
  * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
