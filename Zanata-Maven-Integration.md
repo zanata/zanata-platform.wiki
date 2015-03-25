@@ -139,7 +139,3 @@ will give an overview of the goals which are available in the plugin.
     mvn zanata:help -Ddetail=true
 
 lists all goals and their parameters.
-
-# Reference Guide
-
-The latest documentation of the plugin's goals and parameters is linked here: http://zanata.org/documentation.html
