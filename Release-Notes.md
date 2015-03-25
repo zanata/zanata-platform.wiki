@@ -29,7 +29,6 @@ Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of
  - Translating while filtering: filtered document list no longer shows an empty page when the number of pages is reduced by translating (see [[bug 947832 | https://bugzilla.redhat.com/show_bug.cgi?id=947832]])
 
 ### 2.0
-- [[New in 2.0]]
 - [[Raw Documents]]
 - [[Open ID]]
 - [[Translation History]]
