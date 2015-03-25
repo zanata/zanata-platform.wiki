@@ -114,7 +114,8 @@ These properties should be set to the location where Zanata will store system st
 ## Configure security domain `zanata` in standalone.xml
 
 Insert following under element `<security-domains>`:
-[source,xml]
+```
+```xml
 <security-domains>
     ...
     <security-domain name="zanata">
@@ -134,6 +135,7 @@ Insert following under element `<security-domains>`:
     </security-domain>
     ...
 </security-domains>
+```
 
 If jboss is running, tell it to apply the change with:
 ```sh
