@@ -112,7 +112,6 @@ $ $EDITOR standalone/configuration/standalone.xml
 These properties should be set to the location where Zanata will store system statistics, and search indexes respectively.
 
 ## Configure security domain `zanata` in standalone.xml
-===== Security Domains
 
 Insert following under element +<security-domains>+:
 [source,xml]
