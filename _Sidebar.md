@@ -5,7 +5,6 @@
 - [[Documentation]]
 - Clients
    - [[Maven Integration|Zanata Maven Integration]]
-   - [[Java command line client |Zanata Java Client]]
    - Java client in Fedora
          - [[Fedora Packaging Guide|Fedora packaging Guide]]
          - [[Status update|Fedora package status]]
