@@ -141,10 +141,11 @@ To run integration tests (`mvn integration-test` or `mvn verify`), a fresh insta
 ```sh
 $ mvn clean install -DskipTests -Pnogwt
 $ cp zanata-war/target/zanata-2.2-SNAPSHOT.war $JBOSS_HOME/standalone/deployments/zanata.war
+- Start JBoss service. http://localhost:8080/zanata
 ```
 # Other things that might help
 In `bin/standalone.conf`:
- * To increase memory for classes (and multiple redeployments), change -XX:MaxPermSize=256m to -XX:MaxPermSize=512m
+ * To increase memory for classes (and multiple redeployments), change `-XX:MaxPermSize=256m` to `-XX:MaxPermSize=512m`
  * To enable debugging, uncomment `JAVA_OPTS="$JAVA_OPTS -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"`
  * To fix the [JBoss EAP 6 problem where most of the logging is missing](http://stackoverflow.com/questions/12670415/log4j-doesnt-log-anything-under-jboss-6-eap), add this line:
 
