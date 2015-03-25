@@ -22,7 +22,7 @@ You can use this as a base and change any of the `true`, `false` or number value
 Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of each parameter can be found on the [Okapi IDML Filter page](http://www.opentag.com/okapi/wiki/index.php?title=IDML_Filter)
 
 ### 2.3
- - (723084)[https://bugzilla.redhat.com/show_bug.cgi?id=723084]|[[Bookmarking Messages]] - individual rows within a document can now be bookmarked
+ - [723084](https://bugzilla.redhat.com/show_bug.cgi?id=723084)|[[Bookmarking Messages]] - individual rows within a document can now be bookmarked
  - [[Offline Translation Features]]: non-po projects can now be translated offline
  - Alphabetical Project List: project list is now sorted alphabetically by default (see [[bug 727826 | https://bugzilla.redhat.com/show_bug.cgi?id=727826]])
  - [[Validation Features]]: validation can now be run on multiple documents
