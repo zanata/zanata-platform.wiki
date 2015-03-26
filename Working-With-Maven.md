@@ -1,7 +1,3 @@
-# Overview
-
-This document outlines the usage of maven within the zanata-war project.
-
 # Installing Maven on Fedora
 
 Download Maven from http://maven.apache.org/download.cgi.  Version 3.0.x is recommended.
