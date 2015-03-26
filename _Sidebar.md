@@ -1,7 +1,6 @@
 # Zanata wiki
 
 - [[Home]]
-- [[Release Notes]]
 - [[Documentation]]
 - Clients
    - [[Maven Integration|Zanata Maven Integration]]
