@@ -1,4 +1,4 @@
-_Notes and guide here are to be move to zanata.org/help_
+_Notes and guide here are to be move to http://zanata.org/help_
 
 ##### Editing Custom document parameters
 
@@ -18,3 +18,11 @@ newTuOnBr.b=false
 
 You can use this as a base and change any of the `true`, `false` or number values.
 Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of each parameter can be found on the [Okapi IDML Filter page](http://www.opentag.com/okapi/wiki/index.php?title=IDML_Filter)
+
+
+### Others
+- [[Offline Translation Features]]: non-po projects can now be translated offline
+- [[Validation Features]]: validation can now be run on multiple documents
+- [[Raw Documents]]
+- [[Translation History]]
+- [[Role Assignment Rules]]
