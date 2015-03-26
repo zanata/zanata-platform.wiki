@@ -1,5 +1,7 @@
 _* Note:Please visit [Docs] (http://zanata.readthedocs.org/en/latest/) and [Zanata Help](http://zanata.org/help/) for latest documentation. Documentation for development of Zanata itself will stay on this wiki.*_
 
+### [Release notes](http://zanata.readthedocs.org/en/latest/release-notes/)
+
 # About Zanata
 
 Zanata is a web-based system for managing localization projects. Localization (L10n) is the process of translating software or documentation into different languages.
