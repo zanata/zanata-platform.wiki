@@ -1,1 +1,0 @@
-Please refer to [Latest Zanata Relese-Notes](http://zanata.readthedocs.org/en/latest/release-notes/) for Zanata release notes.
