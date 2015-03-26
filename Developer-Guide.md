@@ -1,7 +1,3 @@
-# Zanata Developer Guide
-
- * [[JBoss AS 7|JBoss AS 7]]
-
 # Build Status (Travis, master branch)
 
 - zanata-parent [![Build Status](https://travis-ci.org/zanata/zanata-parent.svg?branch=master)](https://travis-ci.org/zanata/zanata-parent)
@@ -11,7 +7,7 @@
 
 # Development tools
 
-- Java Development Kit (JDK) 1.7 - yum install java-1.7.0-openjdk-devel
+- Java Development Kit (JDK) 1.7
 - GIT - Source code repository
 - Eclipse IDE for J2EE (Kepler 4.2) or IntelliJ IDEA
 - MySQL database 5.1 - 5.5, or mariadb
@@ -19,29 +15,15 @@
 - Maven v3
 
 
-# Zanata Developer Setup Guide
+# Developer Setup Guide
 
 NB: if you just want to run Zanata via integration tests (or via `cargo:run`) you need not set up mysql, JBoss or the datasource.
 
+1. Install JDK 1.7 `yum install java-1.7.0-openjdk-devel`
+1. Install git and clone Zanata repo [[https://github.com/zanata/zanata-server.git]]
+1. [[Install and setup Maven|Working With Maven]]
+1. [[Install and setup MySQL|Database Setup]]
+1. [[Install and setup JBoss|JBoss Setup]]
+1. [[Install and setup IDE|Eclipse-Setup]]
 
-1. install JDK 1.7 (see above)
-1. install git
-1. Clone Zanata repo [[https://github.com/zanata/zanata-server.git]]
-1. [install Maven](Working-With-Maven#Installing_Maven_on_Fedora)
-1. [install MySQL client and server](Database-Setup#Install_MySQL)
-1. [create database: zanata](Database-Setup#Setup_for_Zanata)
-1. [install JBoss](JBoss-Setup)
-1. [configure JBoss](JBoss-Setup#JBoss_Configuration)
-1. [add MySQL JDBC driver to JBoss](Database-Setup#JDBC_Driver)
-1. [add Zanata datasource to JBoss](JBoss-Setup#Datasource)
-1. [add mysql and JBoss details to maven settings](JBoss-Setup#Configuring_Zanata_to_deploy_to_JBoss_AS)
-1. [install Eclipse](Eclipse-Setup#Getting_Eclipse)
-1. [add Eclipse plugins](Eclipse-Setup#Recommended_Plugins)
-1. [prepare zanata for eclipse import](Eclipse-Setup#Import_Zanata_Project)
-1. import zanata into eclipse
-1. [configure Eclipse](Eclipse-Setup#Configuration)
-
-
-# Zanata Architecture Overview
-See [[Architecture]]
-![Architecture overview](http://zanata.org/images/diagrams/zanata-2.0-architecture-overview.svg)
+# [[Architecture Overview|Architecture]]
