@@ -1,3 +1,5 @@
+**Zanata has been thoroughly tested against MySQL 5.5 and the Zanata team therefore recommends that you install and use this version with Zanata.**
+
 # Install MySQL
 
 1. Install MySQL client - `yum install mysql`
