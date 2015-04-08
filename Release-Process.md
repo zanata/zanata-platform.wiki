@@ -111,6 +111,7 @@ If Zanata's version of JBoss EAP has been updated recently, you may need to upda
 
     # Get latest translations and commit to local integration/master before branching
     mvn zanata:pull -B
+    mvn -q com.googlecode.l10n-maven-plugin:l10n-maven-plugin:1.8:validate -pl zanata-war
     git add **/src/main/resources/**/*_*.properties
     git commit -m "Fetch updated translations from translate.zanata.org"
 
