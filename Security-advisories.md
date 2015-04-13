@@ -1,6 +1,21 @@
-This page lists all security vulnerabilities fixed in zanata. Each vulnerability is assigned a security impact rating on a four-point scale (low, moderate, important and critical). The versions that are affected by each vulnerability are also listed. 
+This page lists all security vulnerabilities fixed in Zanata. Each vulnerability is assigned a security impact rating on a four-point scale (low, moderate, important and critical). The versions that are affected by each vulnerability are also listed.
 
-## [CRITICAL] CVE-2013-2165 JBoss RichFaces: Remote code execution due to insecure deserialization
+## [CRITICAL] [CVE-2015-0279](https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2015-0279) RichFaces: Remote Command Execution via insufficient EL parameter sanitization
+
+### Description
+
+Remote attackers can inject EL (Expression Language) via "do" parameter.  This leads to remote Java method execution vulnerability.  The fix for this issue prevents processing of expressions containing parentheses.
+
+### Affected versions
+
+3.0.0-3.6.1
+
+### Patch commit(s)
+
+https://github.com/zanata/zanata-server/commit/f7988dee4db5826e93cb4b6af09a4af8dd0777b6
+
+
+## [CRITICAL] [CVE-2013-2165](https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2013-2165) JBoss RichFaces: Remote code execution due to insecure deserialization
 
 ### Description
 
@@ -15,7 +30,7 @@ A flaw was found in the way RichFaces ResourceBuilderImpl handled deserializatio
 https://github.com/zanata/zanata-server/commit/fe0c9cac69da2420eb749d7d23437db78fab81da
 
 
-## [CRITICAL] CVE-2013-4486 Zanata: Remote code execution due to EL interpolation in logging
+## [CRITICAL] [CVE-2013-4486](https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2013-4486) Zanata: Remote code execution due to EL interpolation in logging
 
 ### Description
 
