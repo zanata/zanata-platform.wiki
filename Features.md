@@ -23,5 +23,4 @@ Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of
 ### Others
 - [[Offline Translation Features]]: non-po projects can now be translated offline
 - [[Raw Documents]]
-- [[Translation History]]
 - [[Role Assignment Rules]]
