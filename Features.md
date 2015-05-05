@@ -22,4 +22,3 @@ Zanata uses Okapi IDML Filter to process IDML documents, so the usage details of
 
 ### Others
 - [[Raw Documents]]
-- [[Role Assignment Rules]]
