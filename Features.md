@@ -1,4 +1,4 @@
-_Notes and guide here are to be move to http://zanata.org/help_
+_Notes and guide here are to be move to http://zanata.readthedocs.org/en/latest/
 
 ##### Editing Custom document parameters
 
