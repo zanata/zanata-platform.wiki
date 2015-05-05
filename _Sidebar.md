@@ -1,7 +1,7 @@
 # Zanata wiki
 
 - [[Home]]
-- [[Documentation]]
+- [[ReadTheDocs|Documentation]]
 - [[REST API|Rest API]]
  * [[Terminology|Rest API Terminology]]
  * [[Extensions|REST Extensions]]
