@@ -6,11 +6,4 @@ The Command-Line Client and Maven plugin invoke the same set of commands, acting
 
 Commands are concrete implementations, whereas Options are interfaces that have different implementations for different clients. For each available client command there is usually 1 Command class, 1 Options interface and 2 Options implementations. e.g. `PutProjectCommand` (command implementation), `PutProjectOptions` (options interface), `PutProjectOptionsImpl` (options implementation used by Command-Line Client) and `PutProjectMojo` (options implementation used by Maven Plugin).
 
-
-![Hierarchy of ZanataCommand classes](http://zanata.org/images/diagrams/zanata-2.0-client-commands-hierarchy.png)
-
-
 The `BasicOptions` hierarchy looks complex as it describes 3 overlapping hierarchies. There is a hierarchy of interfaces, a hierarchy under `ConfigurableMojo` and a hierarchy under `ConfigurableOptionsImpl`. All 3 of these hierarchies follow the same pattern, and members of the latter 2 make up the leaf nodes of the former.
-
-![Hierarchy of BasicOptions interfaces and classes](http://zanata.org/images/diagrams/zanata-2.0-client-options-hierarchy.png)
-
