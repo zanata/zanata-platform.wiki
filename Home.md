@@ -13,13 +13,10 @@ Zanata is free software, licensed under the [LGPL](http://www.gnu.org/licenses/l
 
 For more information, please visit http://zanata.org/
 
-**IRC channel@Freenode** [http://webchat.freenode.net/?channels=zanata]
+#### [IRC channel@Freenode](http://webchat.freenode.net/?channels=zanata)
 
-#### [Documentation] (http://docs.zanata.org/)
+#### [Documentation](http://docs.zanata.org/)
 
 #### [Release notes](http://docs.zanata.org/en/latest/release-notes/index.html)
 
-# Issue tracking
-- https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata - new issues
-- https://bugzilla.redhat.com/buglist.cgi?product=Zanata - current issues
-- http://code.google.com/p/flies/issues/list - old issue (obsolete)
+#### [Issues](http://zanata.org/issues/)
