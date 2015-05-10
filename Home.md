@@ -1,6 +1,6 @@
-_* Note:Please visit [readthedocs] (http://zanata.readthedocs.org/en/latest/) for latest documentation. Documentation for development of Zanata itself will stay on this wiki.*_
+_* Note:Please visit [Zanata Documentation] (http://docs.zanata.org/en/latest/) for latest documentation. Documentation for development of Zanata itself will stay on this wiki.*_
 
-### [Release notes](http://zanata.readthedocs.org/en/latest/release-notes/)
+### [Release notes](http://docs.zanata.org/en/latest/release-notes/index.html)
 
 # About Zanata
 
