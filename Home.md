@@ -1,7 +1,3 @@
-_* Note:Please visit [Zanata Documentation] (http://docs.zanata.org/en/latest/) for latest documentation. Documentation for development of Zanata itself will stay on this wiki.*_
-
-### [Release notes](http://docs.zanata.org/en/latest/release-notes/index.html)
-
 # About Zanata
 
 Zanata is a web-based system for managing localization projects. Localization (L10n) is the process of translating software or documentation into different languages.
@@ -19,8 +15,9 @@ For more information, please visit http://zanata.org/
 
 **IRC channel@Freenode** [http://webchat.freenode.net/?channels=zanata]
 
+#### [Documentation] (http://docs.zanata.org/)
 
-
+#### [Release notes](http://docs.zanata.org/en/latest/release-notes/index.html)
 
 # Issue tracking
 - https://bugzilla.redhat.com/enter_bug.cgi?product=Zanata - new issues
