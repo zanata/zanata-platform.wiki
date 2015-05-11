@@ -1,3 +1,4 @@
+[Zanata.org](http://zanata.org) | [Twitter](http://www.twitter.com/#!/zanatatm) | [Blog](http://blog-zanatatm.rhcloud.com/) | [IRC@Freenode](http://webchat.freenode.net/?channels=zanata)
 # About Zanata
 
 Zanata is a web-based system for managing localization projects. Localization (L10n) is the process of translating software or documentation into different languages.
@@ -12,8 +13,6 @@ For projects hosted on jboss.org, use the JBoss instance of Zanata at [translate
 Zanata is free software, licensed under the [LGPL](http://www.gnu.org/licenses/lgpl-2.1.html)
 
 For more information, please visit http://zanata.org/
-
-#### [IRC channel@Freenode](http://webchat.freenode.net/?channels=zanata)
 
 #### [Documentation](http://docs.zanata.org/)
 
