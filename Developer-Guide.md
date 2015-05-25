@@ -11,8 +11,8 @@
 - GIT - Source code repository
 - Eclipse IDE for J2EE (Kepler 4.2) or IntelliJ IDEA
 - MySQL database 5.1 - 5.5, or mariadb
-- WildFly 8.1+ or EAP 6.3+ (can be auto-installed for integration tests)
-- Maven v3
+- WildFly 9+ or EAP 6.4+ (can be auto-installed for integration tests)
+- Maven 3.0.5
 
 
 # Developer Setup Guide
