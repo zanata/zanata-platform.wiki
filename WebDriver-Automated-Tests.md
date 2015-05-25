@@ -8,26 +8,28 @@ WebDriver is a great solution to write and maintain test code. It integrates wel
 You can find more information [here](http://docs.seleniumhq.org/docs/03_webdriver.jsp).
 
 ### Structure of Zanata server/functional-test module
-* src/main/java/org/zanata/page/**/*Page.java
-    * all the web driver mapped page objects.
-* src/main/java/org/zanata/workflow/*.*.java
-    * these map to actual Zanata workflows. It encapsulates common page interactions.
-* src/test/java/org/zanata/feature/testharness/TestPlan.java
-    * The Test Plan. Any test to be run by Zanata CI needs to be listed in this file.
-* src/test/java/org/zanata/feature/testharness/*TestSuite.java
-    * Test suite Categories, e.g. BasicAcceptance, for categorised test execution
-* src/test/java/org/zanata/feature/**/*Test.java
-    * tests run by junit runners that use WebDriver to perform our automated tests
-* src/main/java/org/zanata/page/WebDriverFactory.java
-    * this is the factor to create a singleton web driver instance to use. It will read in a properties file and based on the value it will create different driver (i.e. firefox, chrome, htmlUnit).
-* src/test/resources/setup.properties
-    * this file is the properties file being used in WebDriverFactory. It will be filtered by maven.
-* src/test/resources/zanata-user-config/*.ini
-    * zanata config file used by tests. It will be filtered by maven.
-* sample-projects
-    * sample projects that are used to test zanata client server interaction. zanata.xml and pom.xml will be filtered by maven.
-* src/test/resources/
-    * everything else under this are files needed to setup a JBoss EAP6(AS7) instance for Zanata. See pom.xml under cargo maven plugin.
+#### src/main/java/org/zanata/page/(Section)/(PageName)Page.java
+The WebDriver mapped page objects.  These represent a page in the Zanata application, with locators and "actions" one would take on said page.  For example, clickSaveButton().
+#### src/main/java/org/zanata/workflow/(WorkflowName)Workflow.java
+These map to actual Zanata workflows. It encapsulates common user interactions, such as logging in, creating a project etc.
+#### src/test/java/org/zanata/feature/testharness/TestPlan.java
+The Test Plan. Any test to be run by Zanata CI needs to be listed in this file.  Try to keep this in the same folder order as listed alphabetically.
+
+#### src/test/java/org/zanata/feature/testharness/(SuiteName)TestSuite.java
+Test suite Categories, e.g. BasicAcceptance, for categorised test execution
+#### src/test/java/org/zanata/feature/**/*Test.java
+The files run by junit runners using WebDriver to perform our automated tests.
+#### src/main/java/org/zanata/page/WebDriverFactory.java
+This is the factory to create a singleton WebDriver instance to use. It will read in a properties file and based on the value it will create different driver (i.e. firefox, chrome, etc).
+#### Other bits
+##### src/test/resources/setup.properties
+This file is the properties file being used in WebDriverFactory. It will be filtered by maven.
+##### src/test/resources/zanata-user-config/*.ini
+Zanata config file used by tests. It will be filtered by maven.
+##### sample-projects
+Sample projects that are used to test zanata client server interaction. zanata.xml and pom.xml will be filtered by maven.
+#### src/test/resources/
+Everything else under this are files needed to setup a JBoss EAP6(AS7) instance for Zanata. See pom.xml under cargo maven plugin.
 
 ### How to run it
 Functional tests assume a zanata-{version}.war exists in server/zanata-war/target. So assuming you are at zanata server module top level folder:
