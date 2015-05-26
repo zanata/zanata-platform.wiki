@@ -168,40 +168,33 @@ public class SignInPage extends CorePage {
 }
 ```
 ### Description
-```
-@Slf4j
-public class SignInPage extends CorePage {
-```
+
+> public class SignInPage extends CorePage {
+
 All pages should extend CorePage or BasePage.  These two pages represent a "basic Zanata page" with headers and menus.
 
-```
-public static final String LOGIN_FAILED_ERROR = "Login failed";
-```
+> public static final String LOGIN_FAILED_ERROR = "Login failed";
+
 It's often a good idea to make common strings static, and available, to verify against.
 
-```
-private By usernameField = By.id("loginForm:username");
-```
+> private By usernameField = By.id("loginForm:username");
+
 Use variables for locators, especially when they are reused.  Having a findBy(By.ID("loginForm:username") everywhere is unpleasant when locators change.
 
-```
-public SignInPage enterUsername(String username) {
-```
+> public SignInPage enterUsername(String username) {
+
 Use a good, descriptive, but short action name for functions. clickSaveButton, enterUsername, getUsername etc are good examples.
 
-```
-log.info("Enter username {}", username);
-```
+> log.info("Enter username {}", username);
+
 At the start of (or appropriate place in) a function, log what the function is doing, with data where possible.  This improves test debugging when things go wrong.
 
-```
-readyElement(usernameField).sendKeys(username);
-```
+> readyElement(usernameField).sendKeys(username);
+
 Use the Zanata test functions where possible!  readyElement, clickElement etc ensure elements are ready before clicking them, or attempting to enter text.
 
-```
-return new SignInPage(getDriver());
-```
+> return new SignInPage(getDriver());
+
 And then, where possible, return a new instance of the page that the driver will end on.  The extended page class waits for Ajax and html silence, thus disregarding unpleasant implicit waits.
 
 ## Test Plan and Suites
