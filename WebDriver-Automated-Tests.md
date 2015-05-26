@@ -26,10 +26,10 @@ The files run by junit runners using WebDriver to perform our automated tests, e
 This file is the properties file being used in WebDriverFactory. It will be filtered by maven.
 ##### [src/test/resources/zanata-user-config/](https://github.com/zanata/zanata-server/tree/master/functional-test/src/test/resources/zanata-user-config)*.ini
 Zanata config file used by tests. It will be filtered by maven.
-##### sample-projects
+##### [sample-projects](https://github.com/zanata/zanata-server/tree/master/functional-test/sample-projects)
 Sample projects that are used to test zanata client server interaction. zanata.xml and pom.xml will be filtered by maven.
-##### src/test/resources/
-Everything else under this are files needed to setup a JBoss EAP6(AS7) instance for Zanata. See pom.xml under cargo maven plugin.
+##### [src/test/resources/](https://github.com/zanata/zanata-server/tree/master/functional-test/src/test/resources)
+Everything else under this are test data documents, or files needed to set up a JBoss EAP6(AS7) instance for Zanata. See pom.xml under cargo maven plugin.
 
 ### How to run it
 Functional tests assume a zanata-{version}.war exists in server/zanata-war/target. So assuming you are at zanata server module top level folder:
@@ -46,9 +46,9 @@ Functional tests assume a zanata-{version}.war exists in server/zanata-war/targe
 **-DskipTests** skip all unit tests for faster build time :)
 
     $cd functional-test
-    $mvn verify -Dfunctional-test
+    $mvn verify -Dfunctional-test $arguments
 
-You will then watch chrome/firefox pop up and the magic happen.
+You will then watch chrome/firefox pop up and the magic happen - assuming the environment is set up correctly.
 
 ### Command line arguments
 
@@ -69,9 +69,9 @@ The tests are assigned to a ${Category}TestSuite, i.e. **BasicAcceptance**, **De
 
 will execute the tests that make up the pull request validation suite.
 
-### How to change to use chrome
+### Selecting a browser
 
-Firefox (my current version 17) occasionally will hang at random. Chrome seems to run better and faster.
+Firefox may occasionally hang at random, for some users. Chrome seems to run better and faster.
 But unlike firefox, chrome requires a [chromedriver](http://code.google.com/p/selenium/wiki/ChromeDriver) in your system. You can download one (match your chrome version) from [here](http://code.google.com/p/chromedriver/downloads/list).
 
     $cd zanata-war
@@ -87,4 +87,4 @@ This assumes you have a **zanata-{version}.war** already build and you are curre
     $ ...
     $[INFO] Press Ctrl-C to stop the container...
 
-Now JBoss is running and zanata is deployed. You can now run tests in IDE.
+Now JBoss is running and Zanata is deployed. You can now run tests in IDE.
