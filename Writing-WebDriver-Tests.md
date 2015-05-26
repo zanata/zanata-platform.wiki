@@ -1,3 +1,5 @@
+
+
 ## TestCase
 This will be an ever-evolving example along with our test quality and design decisions / improvements.
 
@@ -107,6 +109,100 @@ The assertion should be in the form assert the `target` has `expected <> conditi
 `RetryRule` For giving tests a "second chance" on failure.
 
 ***
+
+## Test Pages
+These are files that represent a page in Zanata, such as the Log In page.
+### Example Page
+```
+/*
+ * Header
+ */
+package org.zanata.page.account;
+
+import lombok.extern.slf4j.Slf4j;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.zanata.page.CorePage;
+import org.zanata.page.dashboard.DashboardBasePage;
+import org.zanata.page.googleaccount.GoogleAccountPage;
+
+@Slf4j
+public class SignInPage extends CorePage {
+
+    public static final String LOGIN_FAILED_ERROR = "Login failed";
+    public static final String ACTIVATION_SUCCESS = "Your account was " +
+            "successfully activated. You can now sign in.";
+
+    private By usernameField = By.id("loginForm:username");
+    private By passwordField = By.id("loginForm:password");
+    private By signInButton = By.id("loginForm:loginButton");
+    private By forgotPasswordLink = By.linkText("Forgot your password?");
+    private By googleButton = By.linkText("Google");
+    private By signUpLink = By.linkText("Sign Up");
+    private By titleLabel = By.className("heading--sub");
+
+    public SignInPage(final WebDriver driver) {
+        super(driver);
+    }
+
+    public SignInPage enterUsername(String username) {
+        log.info("Enter username {}", username);
+        readyElement(usernameField).sendKeys(username);
+        return new SignInPage(getDriver());
+    }
+
+    public SignInPage enterPassword(String password) {
+        log.info("Enter password {}", password);
+        readyElement(passwordField).sendKeys(password);
+        return new SignInPage(getDriver());
+    }
+
+    public DashboardBasePage clickSignIn() {
+        log.info("Click Sign In");
+        clickElement(signInButton);
+        return new DashboardBasePage(getDriver());
+    }
+
+    ...
+}
+```
+### Description
+```
+@Slf4j
+public class SignInPage extends CorePage {
+```
+All pages should extend CorePage or BasePage.  These two pages represent a "basic Zanata page" with headers and menus.
+
+```
+public static final String LOGIN_FAILED_ERROR = "Login failed";
+```
+It's often a good idea to make common strings static, and available, to verify against.
+
+```
+private By usernameField = By.id("loginForm:username");
+```
+Use variables for locators, especially when they are reused.  Having a findBy(By.ID("loginForm:username") everywhere is unpleasant when locators change.
+
+```
+public SignInPage enterUsername(String username) {
+```
+Use a good, descriptive, but short action name for functions. clickSaveButton, enterUsername, getUsername etc are good examples.
+
+```
+log.info("Enter username {}", username);
+```
+At the start of (or appropriate place in) a function, log what the function is doing, with data where possible.  This improves test debugging when things go wrong.
+
+```
+readyElement(usernameField).sendKeys(username);
+```
+Use the Zanata test functions where possible!  readyElement, clickElement etc ensure elements are ready before clicking them, or attempting to enter text.
+
+```
+return new SignInPage(getDriver());
+```
+And then, where possible, return a new instance of the page that the driver will end on.  The extended page class waits for Ajax and html silence, thus disregarding unpleasant implicit waits.
 
 ## Test Plan and Suites
 Test suites are the collections of tests for packages and other suites, and categorised execution of said suite. That is:
