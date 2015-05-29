@@ -11,7 +11,6 @@
  * [[JBoss Setup]]
  * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
- * [[Release Process|Release Process]]
  * [[Eclipse Setup]]
  * [[GWT DevMode]]
  * [[License Compatibility]]
