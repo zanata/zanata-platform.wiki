@@ -1,20 +1,18 @@
 # WARNING
 
-The supported app servers are currently WildFly 8.1.0.Final and EAP 6.3.  AS 7 is no longer supported.
-
-Warning: This page is somewhat out of date.  Please see [[Working-With-Maven]] or ask on the zanata-devel mailing list.
+The supported app servers are currently WildFly 9.0.x. and EAP 6.4.
 
 
-## JBoss EAP 6.3
+## JBoss EAP 6.4
 
-You can [download JBoss EAP 6.3](http://www.jboss.org/jbossas/downloads/) to use with Zanata. Extract the archive. This location will be known as JBOSS_HOME for here on. You can start JBoss by typing the following on your command line.
+You can [download JBoss EAP 6.4](http://www.jboss.org/jbossas/downloads/) to use with Zanata. Extract the archive. This location will be known as JBOSS_HOME for here on. You can start JBoss by typing the following on your command line.
 
 ```sh
 $ cd $JBOSS_HOME
 $ ./bin/standalone.sh
 ```
 
-For developers on Red Hat Enterprise Linux, you can install JBoss EAP 6.3 by typing the following command on the terminal:
+For developers on Red Hat Enterprise Linux, you can install JBoss EAP 6.4 by typing the following command on the terminal:
 
 ```sh
 $ yum -y groupinstall "jboss-eap6"
@@ -34,7 +32,11 @@ You can start JBoss EAP by typing the following command on a terminal:
 $ service jbossas start
 ```
 
-# Preparation:
+# JBoss Configuration
+
+JBoss can be configured manually by editing its `standalone.xml` configuration file. Additionally, it is possible to run the [Zanata installer](https://github.com/zanata/zanata-server/releases) for the specific target JBoss or Wildfly platform and let it configure JBoss for you. Keep in mind the installer works for  released versions of Zanata, so additional configuration may be need to run a development version.
+
+# Manual Configuration:
 ## Configure JNDI entries in standalone.xml
 Search `subsystem xmlns="urn:jboss:domain:naming:1.3"` and add bindings as following. Adjust the paths/emails accordingly.
 
@@ -140,14 +142,18 @@ $ ./jboss-cli.sh -c :reload
 
 The code snippet above is specific to internal authentication.
 
+## Automatic configuration using the Zanata installer
+
+After downloading the [Zanata Installer](https://github.com/zanata/zanata-server/releases) simply extract the file on top of your existing JBoss or Wildfly distribution. Then run the installer script located at `$JBOSS_HOME/bin/zanata-installer/install-zanata`
+
 # Running Integration Tests
 
 To run integration tests (`mvn integration-test` or `mvn verify`), a fresh instance of JBoss is required. Modify the `arquillian.xml` file in `zanata-server`. The `jbossHome` property should point to the location of this new JBoss instance. The integration tests will deploy all needed files, start and stop the instance. Alternatively, this property may be removed and the JBOSS_HOME environment variable may be used.
 
 # Building and deploying:
 ```sh
-$ mvn clean install -DskipTests -Pnogwt
-$ cp zanata-war/target/zanata-2.2-SNAPSHOT.war $JBOSS_HOME/standalone/deployments/zanata.war
+$ mvn clean install -DskipTests -DskipArqTests -DskipFuncTests -Dappserver=jbosseap6 -am -pl zanata-war
+$ cp zanata-war/target/zanata-<version>-SNAPSHOT.war $JBOSS_HOME/standalone/deployments/zanata.war
 - Start JBoss service. http://localhost:8080/zanata
 ```
 # Other things that might help
