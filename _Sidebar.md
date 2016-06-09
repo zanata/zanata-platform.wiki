@@ -7,6 +7,7 @@
  * [[Extensions|REST Extensions]]
  * [[Raw Document API|Raw File REST API]]
 - [[Developer Guide|Developer Guide]]
+ * [[Development Guidelines]]
  * [[Database Setup]]
  * [[JBoss Setup]]
  * [[Install Virus Scanner (Optional)]]
