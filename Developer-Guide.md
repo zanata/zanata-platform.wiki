@@ -13,7 +13,7 @@
 NB: if you just want to run Zanata via integration tests (or via `cargo:run`) you need not set up mysql, JBoss or the datasource.
 
 1. Install JDK 1.8 `yum install java-1.8.0-openjdk-devel`
-1. Install git and clone Zanata repo [[https://github.com/zanata/zanata-server.git]]
+1. Install git and clone Zanata repo [[https://github.com/zanata/zanata-platform.git]]
 1. [[Install and setup Maven|Working With Maven]]
 1. [[Install and setup MySQL|Database Setup]]
 1. [[Install and setup JBoss|JBoss Setup]]
