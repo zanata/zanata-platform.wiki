@@ -10,5 +10,4 @@ This will start a local documentation server and it will refresh the documentati
 
 For the latest publicly available documentation, please visit:
 
-- Server: http://zanata.readthedocs.org/en/latest
-- Client: http://zanata-client.readthedocs.org/en/latest/
+http://zanata.readthedocs.org/en/latest or http://docs.zanata.org/en/release/
