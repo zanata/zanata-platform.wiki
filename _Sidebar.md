@@ -13,7 +13,6 @@
  * [[Install Virus Scanner (Optional)]]
  * [[Working with Maven|Working With Maven]]
  * [[Eclipse Setup]]
- * [[GWT DevMode]]
  * [[License Compatibility]]
  * [[WebDriver Automated Tests]]
      - [[Writing WebDriver Tests]]
