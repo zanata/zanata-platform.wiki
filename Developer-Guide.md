@@ -6,7 +6,7 @@
 - MySQL database 5.1 - 5.5, or mariadb
 - WildFly 10+ or EAP 7+ (can be auto-installed for integration tests)
 - Maven 3.3.9
-
+- Docker 1.12.3
 
 # Developer Setup Guide
 
@@ -18,5 +18,6 @@ NB: if you just want to run Zanata via integration tests (or via `cargo:run`) yo
 1. [[Install and setup MySQL|Database Setup]]
 1. [[Install and setup JBoss|JBoss Setup]]
 1. [[Install and setup IDE|Eclipse-Setup]]
+1. Install and setup docker [[https://docs.docker.com/engine/installation/linux/fedora/]]
 
 # [[Architecture Overview|Architecture]]
