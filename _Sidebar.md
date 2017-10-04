@@ -28,6 +28,7 @@
      - [[Client Command Architecture]]
      - [[Maven Plugin Architecture]]
      - [[Command Line Client Architecture]]
+     - [[React Editor Architecture]]
  * [[Repositories]]
  * [[Where is the code for X?]]
 - [[Security]]
