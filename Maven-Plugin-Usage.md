@@ -1,4 +1,14 @@
+# Maven Plugins for Static Analysis
+
+Zanata's build includes several static analysis plugins. The local `build` script for Zanata skips static analysis by default, unless you add the `-A`/`--analyse` option. The Jenkins build does include static analysis, but if you want to run a single analysis plugin locally, these instructions should help. 
+
+In general, the analysis plugins are configured to skip analysis unless the Maven option `-DstaticAnalysis` is provided, so most of these instructions include that option.
+
+Several of the plugins [get their configuration from the `build-tools` module](https://maven.apache.org/plugins/maven-checkstyle-plugin/examples/multi-module-config.html), so if you get an error message which mentions `build-tools`, it often helps to run this first: `mvn install -DskipTests -pl ':build-tools'`
+
 _Note that these instructions are still in flux. They may do unnecessary work, or not work at all._
+
+# The Plugins
 
 ## Animal Sniffer
 > Checks that compiled bytecode is compatible with the target runtime API (currently Java 8).
@@ -29,7 +39,6 @@ _Note that these instructions are still in flux. They may do unnecessary work, o
 ## Enforcer
 > Checks for banned dependencies, bytecode versions, extra Maven repositories.
 
-    mvn install -DskipTests -pl ':build-tools'
     mvn enforcer:enforce -DstaticAnalysis -pl '!:build-tools'
 
 ## FindBugs/SpotBugs
