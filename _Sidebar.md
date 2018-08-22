@@ -18,6 +18,7 @@
      - [[Writing WebDriver Tests]]
  * [[Database Tricks]]
  * [[Localize Zanata]]
+ * [[Maven Plugin Usage]]
 - [[Zanata Structure]] (for developers)
  * [[Architecture]]
      - [[Project Pages Architecture]]
