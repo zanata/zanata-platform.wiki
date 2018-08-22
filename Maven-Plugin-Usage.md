@@ -5,6 +5,11 @@ _Note that these instructions are still in flux. They may do unnecessary work, o
 
     mvn -DstaticAnalysis animal-sniffer:check
 
+## Checkstyle
+> Mainly checks formatting style, but also some design rules
+
+    mvn -DstaticAnalysis checkstyle:check
+
 ## Dependency Analyser
 > Checks for the use of transient dependencies which aren't compatible with each other.
 
